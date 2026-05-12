@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hey, I'm André.
 
-<!--
-**andregoepel/andregoepel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior web engineer — 15+ years working across **.NET** (C#, ASP.NET, Blazor)
+and the **modern JavaScript stack** (TypeScript, Vue, Angular, React, Next.js, Node).
 
-Here are some ideas to get you started:
+That combination is rarer than it should be, and it's usually exactly what's needed
+when companies want to modernize without throwing away what already works.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I take on:**
+
+- Legacy web stacks that should have been modernized two years ago
+- Performance and scaling problems that grew quietly with the business
+- New modules that need to fit into system landscapes older than the team running them
+- Embedded senior capacity: code, reviews, architecture sparring, mentoring
+
+**Tech I work with regularly:**
+
+`.NET` · `C#` · `ASP.NET` · `Blazor` · `TypeScript` · `Vue` · `Angular` · `React` · `Next.js` · `Node.js`
+
+**How I work:** 100% remote, async-first, EN/DE.
+
+📬 [andre@andregoepel.dev](mailto:andre@andregoepel.dev)
+🌐 [andregoepel.dev](https://andregoepel.dev)
+💼 [linkedin.com/in/andre-goepel](https://linkedin.com/in/andre-goepel)
